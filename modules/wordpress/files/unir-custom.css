@@ -1,0 +1,181 @@
+:root {
+  --unir-primary: #008DB1;
+  --unir-secondary: #253746;
+  --unir-background: #F2F5F7;
+  --unir-surface: #FFFFFF;
+}
+
+html,
+body {
+  background-color: var(--unir-background);
+}
+
+body {
+  color: var(--unir-secondary);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.65;
+}
+
+a {
+  color: var(--unir-primary);
+}
+
+a:hover {
+  color: var(--unir-secondary);
+}
+
+header.wp-block-template-part {
+  padding: 1.25rem clamp(1rem, 5vw, 3rem);
+  color: var(--unir-surface);
+  background-color: var(--unir-secondary);
+  border-bottom: 4px solid var(--unir-primary);
+}
+
+header.wp-block-template-part .wp-block-group.alignwide {
+  width: min(100%, 76rem);
+  margin-inline: auto;
+}
+
+header.wp-block-template-part .wp-block-site-title {
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+header.wp-block-template-part .wp-block-site-title a {
+  color: var(--unir-surface);
+}
+
+main.wp-block-group.unir-main {
+  box-sizing: border-box;
+  width: min(100% - 2rem, 1100px);
+  max-width: 1100px;
+  margin-block: 24px !important;
+  margin-inline: auto !important;
+  padding: 0;
+}
+
+main.wp-block-group.unir-main > .wp-block-query {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
+.wp-block-post-template {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+  margin: 0;
+  padding: 0;
+}
+
+main.unir-main .wp-block-post-template > li {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  list-style: none;
+}
+
+main.unir-main .wp-block-post {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 32px;
+  background-color: var(--unir-surface);
+  border: 1px solid rgba(37, 55, 70, 0.08);
+  border-radius: 1rem;
+  box-shadow: 0 0.75rem 2rem rgba(37, 55, 70, 0.08);
+}
+
+.wp-block-post-title {
+  color: var(--unir-secondary);
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  line-height: 1.2;
+  margin-block: 0;
+}
+
+.wp-block-post-title a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.wp-block-post-title a:hover {
+  color: var(--unir-primary);
+}
+
+.wp-block-post-content {
+  max-width: 70ch;
+  margin-inline: auto;
+  margin-block-start: 16px;
+  color: var(--unir-secondary);
+  font-size: 1.05rem;
+}
+
+.wp-block-post-content h2 {
+  margin-block: 1.5rem 0.75rem;
+  padding-left: 0.85rem;
+  color: var(--unir-primary);
+  border-left: 4px solid var(--unir-primary);
+  font-size: clamp(1.25rem, 2.5vw, 1.6rem);
+  line-height: 1.3;
+}
+
+.wp-block-post-content > ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: 0.75rem;
+  margin: 1rem 0 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.wp-block-post-content > ul > li {
+  box-sizing: border-box;
+  min-width: 0;
+  padding: 0.8rem 1rem;
+  background-color: var(--unir-background);
+  border-left: 4px solid var(--unir-primary);
+  border-radius: 0.6rem;
+  font-weight: 600;
+}
+
+footer.wp-block-template-part {
+  margin-block-start: 0 !important;
+  padding: 1.5rem clamp(1rem, 5vw, 3rem) 0;
+  color: var(--unir-surface);
+  background-color: var(--unir-secondary);
+  border-top: 4px solid var(--unir-primary);
+}
+
+footer.wp-block-template-part > * {
+  display: none !important;
+}
+
+footer.wp-block-template-part::after {
+  display: block;
+  padding: 1rem 0;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 0.95rem;
+  text-align: center;
+  content: "Proyecto académico · Máster en DevOps · 2026";
+}
+
+@media (max-width: 40rem) {
+  header.wp-block-template-part {
+    padding-inline: 1rem;
+  }
+
+  main.wp-block-group.unir-main {
+    width: calc(100% - 1.25rem);
+  }
+
+  main.unir-main .wp-block-post {
+    padding: 16px;
+    border-radius: 0.75rem;
+  }
+
+  .wp-block-post-content > ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
